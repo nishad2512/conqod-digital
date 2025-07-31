@@ -45,7 +45,8 @@ const generateBackgroundImagesFlow = ai.defineFlow(
 
     const generatedImages = [];
 
-    for (let i = 0; i < numberOfImages; i++) {\n      const {media} = await ai.generate({
+    for (let i = 0; i < numberOfImages; i++) {
+      const {media} = await ai.generate({
         model: 'googleai/gemini-2.0-flash-preview-image-generation',
         prompt: `Generate a background image similar to a metallictorus, ${imageDescription}`,
         config: {
