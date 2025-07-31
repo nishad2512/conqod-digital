@@ -6,31 +6,30 @@ export default function Hero() {
   return (
     <section id="home" className="relative w-full h-[80dvh] min-h-[600px] overflow-hidden">
       <div className="container relative z-10 mx-auto grid h-full items-center gap-6 px-4 md:grid-cols-2 md:px-6">
-        <div className="space-y-4 text-left">
-          <h1 className="text-4xl font-bold tracking-tighter text-accent sm:text-5xl md:text-6xl lg:text-7xl">
-            Code, Conquer, Innovate
+        <div className="space-y-7 text-left">
+          <h1 className="text-lg font-semibold gradient-text text-accent sm:text-5xl md:text-6xl lg:text-6xl">
+            Code, <br />Conquer, <br />Innovate
           </h1>
-          <p className="max-w-[700px] text-muted-foreground md:text-xl">
-            We build cutting-edge digital solutions that empower businesses to thrive in a fast-paced world. Let&apos;s
-            build the future, together.
+          <p className="max-w-[800px] text-muted-foreground md:text-lg">
+          We Build Powerful Web & App Solutions
           </p>
-          <div className="flex flex-col gap-2 min-[400px]:flex-row">
-            <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+          <div className="flex flex-col gap-3 min-[400px]:flex-row">
+            <Button asChild size="lg" variant="outline" className="rounded-lg p-6 font-medium shadow-[0_4px_12px_rgba(224,224,224,0.15)] hover:shadow-[0_6px_16px_rgba(224,224,224,0.25)] transition-all duration-300">
               <Link href="#services">Our Services</Link>
             </Button>
-            <Button asChild variant="outline" size="lg">
+            <Button asChild variant="outline" size="lg" className="rounded-lg p-6 font-medium shadow-[0_4px_12px_rgba(224,224,224,0.15)] hover:shadow-[0_6px_16px_rgba(224,224,224,0.25)] transition-all duration-300">
               <Link href="#contact">Get in Touch</Link>
             </Button>
           </div>
         </div>
         <div className="relative h-full w-full hidden md:flex items-center justify-center">
-            <div className="w-[500px] h-[500px]">
+            <div className="w-100% h-100%">
                 <Image
-                  src="https://placehold.co/500x500.png"
+                  src="/logo.png"
                   alt="Abstract Graphic"
-                  width={500}
-                  height={500}
-                  className="animate-spin-slow"
+                  width={600}
+                  height={600}
+                  className="animate-[spin_10s_ease-in-out_infinite]"
                   data-ai-hint="abstract graphic"
                 />
             </div>
