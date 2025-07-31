@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import Metallictorus from "./metallictorus";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -25,7 +25,13 @@ export default function Hero() {
         </div>
         <div className="relative h-full w-full hidden md:flex items-center justify-center">
             <div className="w-[500px] h-[500px]">
-                <Metallictorus />
+                <Image
+                  src="https://placehold.co/500x500.png"
+                  alt="Abstract graphic"
+                  width={500}
+                  height={500}
+                  data-ai-hint="abstract graphic"
+                />
             </div>
         </div>
       </div>
