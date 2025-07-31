@@ -1,4 +1,5 @@
 import { config } from 'dotenv';
 config();
 
-import '@/ai/flows/generate-background-images.ts';
+// Intentionally left empty to resolve server start-up issues.
+// Flows can be added back one by one to identify the source of the error.
