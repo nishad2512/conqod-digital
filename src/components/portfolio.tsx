@@ -77,18 +77,23 @@ export default function Portfolio() {
         <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 pt-12">
           {portfolioItems.map((item, index) => (
             <Card key={index} className="bg-[#111111] border border-primary/30 rounded-lg overflow-hidden flex flex-col">
-              <Image
-                src={item.image}
-                alt={item.title}
-                width={600}
-                height={400}
-                className="aspect-video w-full object-cover"
-                data-ai-hint={item.hint}
-              />
+              <div className="relative">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  width={600}
+                  height={400}
+                  className="aspect-video w-full object-cover"
+                  data-ai-hint={item.hint}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div className="absolute bottom-0 left-0 p-6">
+                  <Badge variant="secondary" className="bg-primary text-primary-foreground text-xs">{item.category}</Badge>
+                  <h3 className="text-xl font-bold text-white mt-2">{item.title}</h3>
+                </div>
+              </div>
               <CardContent className="p-6 flex flex-col flex-grow">
                 <div className="space-y-4 flex-grow">
-                  <Badge variant="secondary" className="bg-primary text-primary-foreground text-xs">{item.category}</Badge>
-                  <h3 className="text-xl font-bold text-white">{item.title}</h3>
                   <p className="text-muted-foreground text-sm">{item.description}</p>
                   <div className="flex flex-wrap gap-2 pt-2">
                     {item.technologies.map((tech) => (
