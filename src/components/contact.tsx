@@ -16,8 +16,8 @@ export default function Contact() {
             Ready to start your project? Reach out to us for a free consultation
           </p>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
-          <div className="lg:col-span-3">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="lg:col-span-2">
             <Card className="bg-black/50 border border-primary/30 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Send us a Message</h3>
@@ -49,7 +49,7 @@ export default function Contact() {
               </CardContent>
             </Card>
           </div>
-          <div className="lg:col-span-2 flex flex-col justify-between gap-8">
+          <div className="lg:col-span-1 flex flex-col justify-between gap-8">
             <Card className="bg-black/50 border border-primary/30 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Contact Information</h3>
