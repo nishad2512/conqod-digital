@@ -10,21 +10,21 @@ const testimonials = [
     quote: "The custom healthcare management system Conqod built has streamlined our operations and improved patient satisfaction. I highly recommend their services.",
     name: "David Park",
     title: "Founder, HealthTech",
-    avatar: "https://placehold.co/100x100.png",
+    avatar: "https://picsum.photos/100/100",
     fallback: "DP"
   },
   {
     quote: "Working with Conqod was a game-changer for our business. Their expertise and dedication are unmatched.",
     name: "Jane Doe",
     title: "CEO, Innovate Inc.",
-    avatar: "https://placehold.co/100x100.png",
+    avatar: "https://picsum.photos/100/100",
     fallback: "JD"
   },
   {
     quote: "The team delivered a high-quality product on time and on budget. We couldn't be happier with the results.",
     name: "John Smith",
     title: "CTO, Tech Solutions",
-    avatar: "https://placehold.co/100x100.png",
+    avatar: "https://picsum.photos/100/100",
     fallback: "JS"
   },
 ];
@@ -50,7 +50,7 @@ export default function Testimonials() {
                     <Card className="bg-black/50 border border-primary/30 rounded-lg">
                       <CardContent className="flex flex-col items-start justify-center p-6 md:p-10 space-y-6 text-left md:flex-row md:items-center md:space-y-0 md:space-x-8">
                         <Avatar className="w-20 h-20">
-                          <AvatarImage src={testimonial.avatar} alt={testimonial.name} data-ai-hint="person photo" />
+                          <AvatarImage src={`${testimonial.avatar}?random=${index}`} alt={testimonial.name} data-ai-hint="person photo" />
                           <AvatarFallback>{testimonial.fallback}</AvatarFallback>
                         </Avatar>
                         <div className="space-y-4">

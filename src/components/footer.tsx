@@ -43,11 +43,11 @@ export default function Footer() {
         <div>
           <h3 className="text-lg font-semibold mb-4">Services</h3>
           <ul className="space-y-3">
-            <li><p className="text-sm text-muted-foreground">Web Development</p></li>
-            <li><p className="text-sm text-muted-foreground">Mobile App Development</p></li>
-            <li><p className="text-sm text-muted-foreground">UI/UX Design</p></li>
-            <li><p className="text-sm text-muted-foreground">E-commerce Solutions</p></li>
-            <li><p className="text-sm text-muted-foreground">Cloud Services</p></li>
+            <li><Link href="#home" className="text-sm text-muted-foreground hover:text-white transition-colors">Web Development</Link></li>
+            <li><Link href="#about" className="text-sm text-muted-foreground hover:text-white transition-colors"></Link></li>
+            <li><Link href="#services" className="text-sm text-muted-foreground hover:text-white transition-colors">Services</Link></li>
+            <li><Link href="#portfolio" className="text-sm text-muted-foreground hover:text-white transition-colors">Portfolio</Link></li>
+            <li><Link href="#contact" className="text-sm text-muted-foreground hover:text-white transition-colors">Contact</Link></li>
           </ul>
         </div>
 
@@ -58,7 +58,7 @@ export default function Footer() {
             <Input 
               type="email" 
               placeholder="Your email" 
-              className="bg-[#1C1C1C] border-[#333] rounded-lg w-full pr-10" 
+              className="bg-black/50 border-conqod-light/10 rounded-lg w-full pr-10" 
             />
             <Button type="submit" variant="ghost" size="icon" className="absolute right-1 top-1/2 -translate-y-1/2 h-8 w-8 text-muted-foreground hover:text-white hover:bg-transparent">
               <ArrowRight className="h-5 w-5" />

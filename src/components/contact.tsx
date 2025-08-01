@@ -16,41 +16,41 @@ export default function Contact() {
             Ready to start your project? Reach out to us for a free consultation
           </p>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2">
-            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div className="sm:col-span-1">
+            <Card className="bg-black/50 border border-conqod-light/30 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Send us a Message</h3>
                 <form className="space-y-6">
                   <div className="space-y-2">
                     <Label htmlFor="name" className="text-sm font-medium text-muted-foreground">Name</Label>
-                    <Input id="name" placeholder="Your Name" className="bg-black/50 border border-primary/30 rounded-lg" />
+                    <Input id="name" placeholder="Your Name" className="bg-black/50 border border-conqod-light/30 rounded-lg" />
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <Label htmlFor="email" className="text-sm font-medium text-muted-foreground">Email</Label>
-                      <Input id="email" type="email" placeholder="your@email.com" className="bg-black/50 border border-primary/30 rounded-lg" />
+                      <Input id="email" type="email" placeholder="your@email.com" className="bg-black/50 border border-conqod-light/30 rounded-lg" />
                     </div>
                     <div className="space-y-2">
                       <Label htmlFor="phone" className="text-sm font-medium text-muted-foreground">Phone</Label>
-                      <Input id="phone" type="tel" placeholder="Your Phone Number" className="bg-black/50 border border-primary/30 rounded-lg" />
+                      <Input id="phone" type="tel" placeholder="Your Phone Number" className="bg-black/50 border border-conqod-light/30 rounded-lg" />
                     </div>
                   </div>
                    <div className="space-y-2">
                     <Label htmlFor="company" className="text-sm font-medium text-muted-foreground">Company</Label>
-                    <Input id="company" placeholder="Your Company" className="bg-black/50 border border-primary/30 rounded-lg" />
+                    <Input id="company" placeholder="Your Company" className="bg-black/50 border border-conqod-light/30 rounded-lg" />
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="message" className="text-sm font-medium text-muted-foreground">Message</Label>
-                    <Textarea id="message" placeholder="How can we help you?" className="min-h-[120px] bg-black/50 border border-primary/30 rounded-lg" />
+                    <Textarea id="message" placeholder="How can we help you?" className="min-h-[120px] bg-black/50 border border-conqod-light/30 rounded-lg" />
                   </div>
                   <Button type="submit" className="w-full bg-accent/90 hover:bg-accent/80 text-accent-foreground scale-100 hover:scale-105 transition-all duration-300 rounded-lg text-base py-6">Send Message</Button>
                 </form>
               </CardContent>
             </Card>
           </div>
-          <div className="lg:col-span-1 flex flex-col gap-8">
-            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+          <div className="sm:col-span-1 flex flex-col gap-8">
+            <Card className="bg-black/50 border border-conqod-light/30 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Contact Information</h3>
                 <div className="space-y-6">
@@ -78,7 +78,7 @@ export default function Contact() {
                 </div>
               </CardContent>
             </Card>
-             <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+             <Card className="bg-black/50 border border-conqod-light/30 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6 text-center">Follow Us</h3>
                 <div className="flex items-center justify-center gap-4">

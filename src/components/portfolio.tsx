@@ -11,7 +11,7 @@ const portfolioItems = [
     title: "E-Commerce Platform",
     description: "A full-featured e-commerce platform with inventory management, payment processing, and customer analytics.",
     technologies: ["React", "Node.js", "MongoDB", "Stripe"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "ecommerce sale",
     link: "#",
   },
@@ -20,7 +20,7 @@ const portfolioItems = [
     title: "Travel Companion App",
     description: "A cross-platform mobile app that helps travelers find local attractions, restaurants, and accommodations.",
     technologies: ["Flutter", "Firebase", "Google Maps API"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "cityscape dusk",
     link: "#",
   },
@@ -29,7 +29,7 @@ const portfolioItems = [
     title: "Healthcare Management System",
     description: "A comprehensive healthcare management system for clinics to manage patients, appointments, and records.",
     technologies: ["React", "Django", "PostgreSQL", "Docker"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "doctor computer",
     link: "#",
   },
@@ -38,7 +38,7 @@ const portfolioItems = [
     title: "Real Estate Marketplace",
     description: "A platform connecting property buyers, sellers, and agents with advanced property search and virtual tours.",
     technologies: ["Next.js", "Node.js", "MongoDB", "AWS"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "house model",
     link: "#",
   },
@@ -47,7 +47,7 @@ const portfolioItems = [
     title: "Fitness Club",
     description: "A responsive web application for a fitness club featuring detailed pricing and membership packages. Quick Link for Enquiry about programs directly through WhatsApp.",
     technologies: ["React", "Tailwind CSS"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "fitness gym",
     link: "#",
   },
@@ -56,7 +56,7 @@ const portfolioItems = [
     title: "Restaurant Management System",
     description: "An integrated system for restaurants to manage orders, inventory, reservations, and staff scheduling.",
     technologies: ["React", "Express.js", "PostgreSQL", "Socket.io"],
-    image: "https://placehold.co/600x400.png",
+    image: "https://picsum.photos/600/400",
     hint: "restaurant interior",
     link: "#",
   },
@@ -76,10 +76,10 @@ export default function Portfolio() {
         </div>
         <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 pt-12">
           {portfolioItems.map((item, index) => (
-            <Card key={index} className="bg-[#111111] border border-primary/30 rounded-lg overflow-hidden flex flex-col">
+            <Card key={index} className="bg-black/50 border border-primary/30 rounded-lg overflow-hidden flex flex-col hover:shadow-[0_6px_16px_rgba(224,224,224,0.15)] transition-all duration-300">
               <div className="relative">
                 <Image
-                  src={item.image}
+                  src={`${item.image}?random=${index}`}
                   alt={item.title}
                   width={600}
                   height={400}

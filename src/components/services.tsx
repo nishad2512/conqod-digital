@@ -37,7 +37,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="services" className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-conqod-dark to-conqod-dark/95">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
@@ -49,7 +49,7 @@ export default function Services() {
         </div>
         <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 pt-12">
           {services.map((service, index) => (
-            <Card key={index} className="flex flex-col p-6 bg-black/50 border-0 rounded-xl transition-all duration-300 hover:-translate-y-1">
+            <Card key={index} className="flex flex-col p-6 bg-black/50 border-0 rounded-xl shadow-[0_4px_12px_rgba(224,224,224,0.05)] hover:shadow-[0_6px_16px_rgba(224,224,224,0.15)] transition-all duration-300">
               <CardHeader className="p-0 !pb-4">
                 {service.icon}
               </CardHeader>
