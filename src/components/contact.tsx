@@ -18,7 +18,7 @@ export default function Contact() {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2">
-            <Card className="bg-black/50 border border-primary/30 p-6 sm:p-8 rounded-xl">
+            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Send us a Message</h3>
                 <form className="space-y-6">
@@ -44,38 +44,32 @@ export default function Contact() {
                     <Label htmlFor="message" className="text-sm font-medium text-muted-foreground">Message</Label>
                     <Textarea id="message" placeholder="How can we help you?" className="min-h-[120px] bg-black/50 border border-primary/30 rounded-lg" />
                   </div>
-                  <Button type="submit" className="w-full bg-accent/90 hover:bg-accent/80 text-accent-foreground scale-100 hover:scale-110 transition-all duration-300 rounded-lg text-base py-6">Send Message</Button>
+                  <Button type="submit" className="w-full bg-accent/90 hover:bg-accent/80 text-accent-foreground scale-100 hover:scale-105 transition-all duration-300 rounded-lg text-base py-6">Send Message</Button>
                 </form>
               </CardContent>
             </Card>
           </div>
-          <div className="lg:col-span-1 flex flex-col justify-between gap-8">
-            <Card className="bg-black/50 border border-primary/30 p-6 sm:p-8 rounded-xl">
+          <div className="lg:col-span-1 flex flex-col gap-8">
+            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
               <CardContent className="p-0">
                 <h3 className="text-2xl font-bold text-white mb-6">Contact Information</h3>
-                <div className="space-y-6 flex flex-col items-center">
+                <div className="space-y-6">
                   <div className="flex items-start gap-4">
-                    <div className="bg-[#1C1C1C] p-3 rounded-full">
-                      <Mail className="h-5 w-5 text-accent" />
-                    </div>
+                    <Mail className="h-5 w-5 text-accent mt-1" />
                     <div>
                       <h4 className="font-semibold text-white">Email</h4>
                       <p className="text-muted-foreground">www.conqod@gmail.com</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
-                     <div className="bg-[#1C1C1C] p-3 rounded-full">
-                      <Phone className="h-5 w-5 text-accent" />
-                    </div>
+                     <Phone className="h-5 w-5 text-accent mt-1" />
                     <div>
                       <h4 className="font-semibold text-white">Phone</h4>
                       <p className="text-muted-foreground">+91 9605263959</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
-                     <div className="bg-[#1C1C1C] p-3 rounded-full">
-                      <MapPin className="h-5 w-5 text-accent" />
-                    </div>
+                     <MapPin className="h-5 w-5 text-accent mt-1" />
                     <div>
                       <h4 className="font-semibold text-white">Location</h4>
                       <p className="text-muted-foreground">MALAPPURAM, KERALA, INDIA</p>
@@ -84,10 +78,10 @@ export default function Contact() {
                 </div>
               </CardContent>
             </Card>
-             <Card className="bg-black/50 border border-primary/30 p-6 sm:p-8 rounded-xl">
-              <CardContent className="p-0 flex flex-col items-center">
-                <h3 className="text-2xl font-bold text-white mb-6">Follow Us</h3>
-                <div className="flex items-center gap-4">
+             <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+              <CardContent className="p-0">
+                <h3 className="text-2xl font-bold text-white mb-6 text-center">Follow Us</h3>
+                <div className="flex items-center justify-center gap-4">
                   <Link href="#" className="bg-[#1C1C1C] p-3 rounded-full text-white hover:bg-accent hover:text-accent-foreground transition-colors">
                     <Twitter className="h-5 w-5" />
                   </Link>
