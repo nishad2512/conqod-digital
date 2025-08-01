@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative w-full h-[80dvh] min-h-[600px] overflow-hidden">
+    <section id="home" className="bg-black relative w-full h-[80dvh] min-h-[600px] overflow-hidden">
       <div className="container relative z-10 mx-auto grid h-full items-center gap-6 px-4 md:grid-cols-2 md:px-6">
         <div className="space-y-7 text-left">
           <h1 className="text-lg font-semibold gradient-text text-accent sm:text-5xl md:text-6xl lg:text-6xl">

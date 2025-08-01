@@ -1,65 +1,109 @@
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, Twitter, Facebook, Linkedin, Instagram } from "lucide-react";
+import Link from "next/link";
 
 export default function Contact() {
   return (
-    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-primary/20">
-      <div className="container mx-auto grid items-center justify-center gap-4 px-4 text-center md:px-6">
-        <div className="space-y-3">
-          <h2 className="text-3xl font-bold tracking-tighter text-accent md:text-4xl/tight">Get in Touch</h2>
-          <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Have a project in mind? We&apos;d love to hear from you.
+    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-black">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+          <h2 className="text-3xl font-bold tracking-tighter text-white md:text-4xl/tight">Get in Touch</h2>
+          <p className="mx-auto max-w-[600px] text-muted-foreground md:text-lg/relaxed">
+            Ready to start your project? Reach out to us for a free consultation
           </p>
         </div>
-        <div className="mx-auto w-full max-w-4xl pt-6">
-          <Card>
-            <div className="grid md:grid-cols-2">
-              <CardContent className="p-6 md:p-8 space-y-4">
-                <div className="flex items-start gap-4">
-                  <Mail className="mt-1 h-6 w-6 text-accent" />
-                  <div>
-                    <h3 className="font-semibold">Email</h3>
-                    <p className="text-muted-foreground">contact@conqod.site</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <Phone className="mt-1 h-6 w-6 text-accent" />
-                  <div>
-                    <h3 className="font-semibold">Phone</h3>
-                    <p className="text-muted-foreground">(123) 456-7890</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <MapPin className="mt-1 h-6 w-6 text-accent" />
-                  <div>
-                    <h3 className="font-semibold">Office</h3>
-                    <p className="text-muted-foreground">123 Innovation Drive, Tech City</p>
-                  </div>
-                </div>
-              </CardContent>
-              <CardContent className="p-6 md:p-8 border-t md:border-t-0 md:border-l">
-                <form className="space-y-4">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
+          <div className="lg:col-span-3">
+            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+              <CardContent className="p-0">
+                <h3 className="text-2xl font-bold text-white mb-6">Send us a Message</h3>
+                <form className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="name">Name</Label>
-                    <Input id="name" placeholder="Enter your name" />
+                    <Label htmlFor="name" className="text-sm font-medium text-muted-foreground">Name</Label>
+                    <Input id="name" placeholder="Your Name" className="bg-[#1C1C1C] border-[#333] rounded-lg" />
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div className="space-y-2">
+                      <Label htmlFor="email" className="text-sm font-medium text-muted-foreground">Email</Label>
+                      <Input id="email" type="email" placeholder="your@email.com" className="bg-[#1C1C1C] border-[#333] rounded-lg" />
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="phone" className="text-sm font-medium text-muted-foreground">Phone</Label>
+                      <Input id="phone" type="tel" placeholder="Your Phone Number" className="bg-[#1C1C1C] border-[#333] rounded-lg" />
+                    </div>
+                  </div>
+                   <div className="space-y-2">
+                    <Label htmlFor="company" className="text-sm font-medium text-muted-foreground">Company</Label>
+                    <Input id="company" placeholder="Your Company" className="bg-[#1C1C1C] border-[#333] rounded-lg" />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="email">Email</Label>
-                    <Input id="email" type="email" placeholder="Enter your email" />
+                    <Label htmlFor="message" className="text-sm font-medium text-muted-foreground">Message</Label>
+                    <Textarea id="message" placeholder="How can we help you?" className="min-h-[120px] bg-[#1C1C1C] border-[#333] rounded-lg" />
                   </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="message">Message</Label>
-                    <Textarea id="message" placeholder="Enter your message" className="min-h-[100px]" />
-                  </div>
-                  <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Send Message</Button>
+                  <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-lg text-base py-6">Send Message</Button>
                 </form>
               </CardContent>
-            </div>
-          </Card>
+            </Card>
+          </div>
+          <div className="lg:col-span-2 space-y-8">
+            <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+              <CardContent className="p-0">
+                <h3 className="text-2xl font-bold text-white mb-6">Contact Information</h3>
+                <div className="space-y-6">
+                  <div className="flex items-start gap-4">
+                    <div className="bg-[#1C1C1C] p-3 rounded-full">
+                      <Mail className="h-5 w-5 text-accent" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-white">Email</h4>
+                      <p className="text-muted-foreground">www.conqod@gmail.com</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-4">
+                     <div className="bg-[#1C1C1C] p-3 rounded-full">
+                      <Phone className="h-5 w-5 text-accent" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-white">Phone</h4>
+                      <p className="text-muted-foreground">+91 9605263959</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-4">
+                     <div className="bg-[#1C1C1C] p-3 rounded-full">
+                      <MapPin className="h-5 w-5 text-accent" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-white">Location</h4>
+                      <p className="text-muted-foreground">MALAPPURAM, KERALA, INDIA</p>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+             <Card className="bg-[#111111] border-0 p-6 sm:p-8 rounded-xl">
+              <CardContent className="p-0">
+                <h3 className="text-2xl font-bold text-white mb-6">Follow Us</h3>
+                <div className="flex items-center gap-4">
+                  <Link href="#" className="bg-[#1C1C1C] p-3 rounded-full text-white hover:bg-accent hover:text-accent-foreground transition-colors">
+                    <Twitter className="h-5 w-5" />
+                  </Link>
+                  <Link href="#" className="bg-[#1C1C1C] p-3 rounded-full text-white hover:bg-accent hover:text-accent-foreground transition-colors">
+                    <Facebook className="h-5 w-5" />
+                  </Link>
+                   <Link href="#" className="bg-[#1C1C1C] p-3 rounded-full text-white hover:bg-accent hover:text-accent-foreground transition-colors">
+                    <Linkedin className="h-5 w-5" />
+                  </Link>
+                   <Link href="#" className="bg-[#1C1C1C] p-3 rounded-full text-white hover:bg-accent hover:text-accent-foreground transition-colors">
+                    <Instagram className="h-5 w-5" />
+                  </Link>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
         </div>
       </div>
     </section>

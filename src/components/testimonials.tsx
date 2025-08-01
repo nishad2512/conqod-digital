@@ -35,8 +35,8 @@ export default function Testimonials() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">Client Testimonials</h2>
-            <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            <h2 className="text-xl font-semibold tracking-tighter sm:text-4xl text-white">Client Testimonials</h2>
+            <p className="max-w-[800px] text-muted-foreground">
              Here's what our clients have to say about working with us
             </p>
           </div>
@@ -47,14 +47,14 @@ export default function Testimonials() {
               {testimonials.map((testimonial, index) => (
                 <CarouselItem key={index}>
                   <div className="p-1">
-                    <Card className="bg-[#111111] border border-primary/30 rounded-lg">
+                    <Card className="bg-black/50 border border-primary/30 rounded-lg">
                       <CardContent className="flex flex-col items-start justify-center p-6 md:p-10 space-y-6 text-left md:flex-row md:items-center md:space-y-0 md:space-x-8">
                         <Avatar className="w-20 h-20">
                           <AvatarImage src={testimonial.avatar} alt={testimonial.name} data-ai-hint="person photo" />
                           <AvatarFallback>{testimonial.fallback}</AvatarFallback>
                         </Avatar>
                         <div className="space-y-4">
-                            <p className="text-lg font-medium text-muted-foreground">&quot;{testimonial.quote}&quot;</p>
+                            <p className="text-lg font-medium text-muted-foreground italic">&quot;{testimonial.quote}&quot;</p>
                             <div className="pt-2">
                                 <p className="font-semibold text-white">{testimonial.name}</p>
                                 <p className="text-sm text-muted-foreground">{testimonial.title}</p>
@@ -71,8 +71,8 @@ export default function Testimonials() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="absolute left-[-20px] top-1/2 -translate-y-1/2 fill-accent stroke-accent hidden md:flex bg-black border-accent hover:bg-accent hover:text-black rounded-full" />
-            <CarouselNext className="absolute right-[-20px] top-1/2 -translate-y-1/2 fill-accent stroke-accent hidden md:flex bg-black border-accent hover:bg-accent hover:text-black rounded-full" />
+            <CarouselPrevious className="absolute left-[-150px] top-1/2 -translate-y-1/2 fill-accent stroke-accent hidden md:flex bg-black border-accent hover:bg-accent hover:text-black rounded-full" />
+            <CarouselNext className="absolute right-[-150px] top-1/2 -translate-y-1/2 fill-accent stroke-accent hidden md:flex bg-black border-accent hover:bg-accent hover:text-black rounded-full" />
           </Carousel>
         </div>
       </div>

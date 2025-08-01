@@ -7,7 +7,7 @@ export default function About() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-8 text-center">
           <div className="space-y-2">
-            <h2 className="text-xl font-medium tracking-tighter text-accent sm:text-2xl md:text-3xl">
+            <h2 className="text-xl font-semibold tracking-tighter text-accent sm:text-4xl md:text-3xl">
               About Conqod
             </h2>
             <p className="max-w-[800px] text-muted-foreground">

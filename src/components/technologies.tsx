@@ -20,16 +20,16 @@ export default function Technologies() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">Technologies We Use</h2>
-            <p className="max-w-[900px] text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed">
+            <h2 className="text-xl font-semibold tracking-tighter sm:text-4xl text-white">Technologies We Use</h2>
+            <p className="max-w-[800px] text-muted-foreground">
               We leverage cutting-edge technologies to deliver exceptional solutions
             </p>
           </div>
         </div>
         <div className="mx-auto max-w-5xl pt-12">
-            <div className="grid grid-cols-2 gap-4 md:grid-cols-5 md:gap-8">
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-5 md:gap-4">
                 {technologies.map((tech) => (
-                    <Card key={tech.name} className="flex flex-col items-center justify-center p-6 bg-[#111111] border border-primary/30 rounded-lg">
+                    <Card key={tech.name} className="flex flex-col items-center justify-center p-4 pr-7 pl-7 bg-black/50 border border-conqod-light/1 rounded-xl scale-90 hover:scale-100 transition-all duration-300">
                         <CardContent className="flex flex-col items-center justify-center gap-4 p-0">
                             {tech.icon}
                             <p className="text-sm font-medium text-muted-foreground">{tech.name}</p>
